@@ -1,0 +1,262 @@
+:root{
+    --cor-primaria: #f4a52c;
+    --cor-secumdaria: #fa7a3d;
+    --corzinha: #f6b756;
+    --cor-info:  #1a1a1a ;
+    --cor-back: #f2f2f2 ; 
+}
+
+nav ul{
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+}
+
+nav ul li{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+nav ul li a{
+    text-align: center;
+    font-size: 18px;
+    transition: all 0.4s ease-in-out;
+}
+
+
+nav ul li a:hover{
+    color: blanchedalmond;
+    text-decoration: underline;
+}
+
+
+
+section.inicio{
+    background: url("../images/fundo.png") no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70vh;
+}
+
+
+
+div.lado-inicio button:hover{
+    font-weight: 600;
+    box-shadow: rgba(0, 0, 0, 0.221) 0px 0px 7px;
+}
+
+
+section.apos, section.proposta{
+    margin: 30px 0;
+}
+
+
+main section.more{
+    height: 55vh;
+    padding: 180px 0;
+    margin: 10px 0
+}
+
+section.more button.setas2{
+    display: none;
+}
+
+div.vantagem ul, div.lista-info ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+div.vantagem ul li, div.lista-info ul li{
+    width: 27%;
+    display: flex;
+    flex-direction: row;
+    margin-right: 44px;
+}
+
+
+section.more{
+    height: 40vh;
+    padding: 150px 0;
+}
+
+div.container{
+    display: block;
+    width: 80%;
+    text-align: center;
+    margin: 10% auto;
+}
+
+section.proposta ol{
+    display: flex;
+    flex-direction: row;
+}
+
+section.proposta ol div.imagem img{ 
+    display: block;
+    width: 100%;
+}
+
+
+
+footer div.noticias{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+footer div.noticias p{
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: bold;
+    padding-left: 12px ;
+
+}
+
+footer div.noticias form{
+    display: flex;
+    gap: 10px;
+}
+
+
+footer div.noticias form input{
+    height: 30px;
+    width: 260px;
+}
+
+footer div.noticias form button{
+    height: 30px;
+    border: none;
+    border-radius: 12px;
+    width: 70px;
+    position: relative;
+    padding-right: 12px;
+}
+
+footer div#info-footer{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+footer div.footer-conteudo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+div#info-footer div{
+    flex-direction: row;
+}
+
+footer div.footer-conteudo div, footer div#info-footer{
+    width: 33%;
+    margin: 0 auto;
+    text-align: center;
+    padding-left: 50px;
+}
+
+
+
+/* ==========================================
+   RESPONSIVIDADE DESKTOP (1024px+)
+========================================== */
+
+@media screen and (min-width: 1024px) {
+
+    nav{
+        width: min(70%, 1400px);
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    section.inicio{
+        min-height: 70vh;
+    }
+
+    div.lado-inicio{
+        width: clamp(300px, 30vw, 450px);
+        margin-right: 45%;
+    }
+
+    main{
+        grid-template-columns:
+        minmax(20px, 1fr)
+        minmax(0, 1200px)
+        minmax(20px, 1fr);
+    }
+
+    main > section{
+        width: 100%;
+    }
+
+    div.vantagem ul,
+    div.lista-info ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    div.vantagem ul li,
+    div.lista-info ul li{
+        width: min(350px, 30%);
+        margin-right: 0;
+    }
+
+    section.more{
+        width: 100%;
+        min-height: 55vh;
+        padding: 150px 20px;
+    }
+
+    div.container{
+        width: min(1200px, 90%);
+        margin: 0 auto;
+    }
+
+    section.proposta ol{
+        display: flex;
+        gap: 30px;
+        align-items: center;
+    }
+
+    section.proposta ol div.imagem{
+        flex: 1;
+    }
+
+    section.proposta ol div.imagem img{
+        width: 100%;
+        height: auto;
+    }
+
+    footer div.noticias{
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    
+    footer div.noticias form input{
+        width: clamp(250px, 25vw, 400px);
+    }
+
+    footer div.footer-conteudo,
+    div#info-footer{
+        width: 100%;
+        max-width: 1400px;
+        margin: auto;
+    }
+
+    footer div.footer-conteudo div,
+    div#info-footer{
+        padding-left: 20px;
+    }
+
+}

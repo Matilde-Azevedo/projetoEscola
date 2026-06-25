@@ -1,0 +1,39 @@
+html{
+    overflow-x: hidden;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    overflow-x: hidden ;
+
+}
+
+h2{
+    text-align: center;
+}
+
+
+a{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+button{
+    background-color: none;
+    border: none;
+    cursor: pointer;
+}
+
+p{
+    text-align: justify;
+    text-indent: 8px;
+}
+
+ul{
+    list-style: none;
+}

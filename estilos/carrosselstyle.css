@@ -1,0 +1,121 @@
+div.carrosel-container{
+  position: absolute;
+    top: 55%;
+    left: 12%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: white;
+    padding: 40px 20px;
+    border-radius: 13px;
+    box-shadow: 6px 6px 4px rgba(0, 0, 0, 0.226);
+}
+
+.imagens-wrapper{
+  width: 160px;
+  height: 180px; /* Largura da imagem visível */
+  overflow: hidden; /* Esconde as imagens que saem do quadro */
+}
+
+.imagens-track{
+  display: flex;
+  transition: transform 0.5s ease-in-out; /* Movimento deslizante suave */
+}
+
+div.img-carrosel p{ 
+  margin: 0;
+  text-align: center;
+}
+
+.imagens-track img {
+  width: 160px;
+  border-radius: 12px;
+}
+
+.seta, .seta2{
+  cursor: pointer;
+  background-color: #f6b756;
+  border-radius: 50%;
+  color: black;
+  border: none;
+  padding: 11px;
+  height: 40px;
+  margin: 0 6px;
+}
+
+
+.lista-info.carrosel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* A "JANELA" */
+.contain-wrapper {
+    overflow: hidden; 
+    width: 100%;       
+}
+
+/* O TRACKER */
+.contain-tracker ul {
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    transition: transform 0.4s ease-in-out; 
+}
+
+div.lista-info.carrosel ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row !important;
+    gap: 0 !important;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    /* justify-content: center; */
+}
+
+/* CADA ITEM (li) */
+.contain-carrosel {
+    flex: 0 0 100%;      
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 0 15px;     
+}
+
+/* Imagem */
+.conteudo img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 621px) {
+    .lista-info.carrosel {
+        flex-direction: row;
+    }
+
+    /* Janela deixa de esconder o overflow */
+    .contain-wrapper {
+        overflow: visible;
+    }
+
+    /* Tracker sem transform */
+    .contain-tracker ul {
+        transform: none !important;
+        flex-wrap: nowrap;
+        gap: 20px;
+    }
+
+    /* Cada item ocupa espaço igual lado a lado */
+    .contain-carrosel {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    /* Esconde as setas */
+    .seta2 {
+        display: none;
+    }
+}
